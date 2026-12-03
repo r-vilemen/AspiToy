@@ -94,7 +94,7 @@ npm run build
 - [`docs/PROGRESS.md`](./docs/PROGRESS.md) — Acompanhamento do progresso de implementação
 
 
-## 6 Equipe: (5)
+## 6. Equipe: (5)
 
 - Igor
 - Walter Felipe Barbosa da Silva
