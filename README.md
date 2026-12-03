@@ -96,7 +96,7 @@ npm run build
 
 ## 6. Equipe: (5)
 
-- Igor
+- Igor Gabriel Paz de Santana
 - Walter Felipe Barbosa da Silva
 - Rodrigo Vilemen de Albuquerque
 - Victor Buregio Pessôa 
