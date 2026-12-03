@@ -92,3 +92,12 @@ npm run build
 - [`docs/SPRINT_PLAN.md`](./docs/SPRINT_PLAN.md) — Planejamento detalhado dos 5 Sprints
 - [`docs/DECISIONS.md`](./docs/DECISIONS.md) — Registro de Decisões Arquiteturais (ADRs)
 - [`docs/PROGRESS.md`](./docs/PROGRESS.md) — Acompanhamento do progresso de implementação
+
+
+## 6 Equipe: (5)
+
+- Igor
+- Walter Felipe Barbosa da Silva
+- Rodrigo Vilemen de Albuquerque
+- Victor Buregio Pessôa 
+- Maria Luiza dos Santos Oliveira 
